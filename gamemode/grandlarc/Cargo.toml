@@ -8,7 +8,7 @@ crate-type = ["cdylib"]
 
 [dependencies]
 omp = {path="../../omp"}
-rand = "0.8.5"
+rand = "0.8.6"
 encoding = "0.2"
 encoding-index-simpchinese = "1.20141219.5"
 encoding-index-singlebyte = "1.20141219.5"
